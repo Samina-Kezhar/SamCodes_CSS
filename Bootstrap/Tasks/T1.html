@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <title>Document</title>
+</head>
+<body>
+        
+
+    <!-- create a full width dark header with a centered uppercase.Add a welcome section inside container.
+        Display 3 events cards:
+        1. Coding comptition(primary bg)
+        2. Robotics(success bg)
+        3.Technical(warning bg)
+        4.Apply diff padding,margins,width,borders,rounded corners and shadows to the cards 
+        5.Arrange the cards horizontally using display
+        6.Add a registration notice with the danger bg and the white text
+        7.Position a new label at the top right corner of the notice
+        8.Add a fixed help button at the bottom right corner-->
+
+
+    <div class=" bg-dark p-4 mb-4 container-fluid">
+        <h1 class=" text-uppercase text-center text-white fw-bold">College Technical Fest</h1>
+    </div>
+    <div class="text-center container">
+        <div class="mb-4 container-fluid">
+            <h2 class=" text-uppercase text-center text-primary">Welcome to Technical Fest</h2>
+        </div>
+        <div class="d-inline-block bg-primary m-3 rounded p-3 border border-dark">
+            <h3 class="text-center text-white">Coding</h3>
+            <p class="text-center text-white">Programming Event</p>
+        </div>
+        <div class="d-inline-block bg-success m-3 rounded  p-3 border border-dark">
+            <h3 class="text-center text-white">Robotics  </h3>
+            <p class="text-center text-white">Robotics workshop</p>
+        </div>
+        <div class="d-inline-block bg-warning m-3 rounded p-3 border border-dark">
+            <h3 class="text-center text-white">Technical quiz </h3>
+            <p class="text-center text-white">Test your knowledge</p>
+        </div>
+        
+    </div>
+    <div class="container mt-3 p-4 text-white bg-danger position-relative rounded text-center">
+        <span class="position-absolute top-0 end-0 bg-warning text-dark">New</span>
+        <h4 class="fw-bold">Registration Open</h4>
+        <p>Last Date:-18 Dec 2026</p>
+    </div>
+    <div class=" container-fluid bg-dark  mt-3 ">
+        <h5 class="text-center text-white">Technical Fest 2026</h5>
+    </div>
+    <!-- <div class="position-fixed  bottom-0 end-0">
+        <button class="bg-primary text-white text-center rounded m-3">Help</button>
+    </div> -->
+<input type="button" class="position-fixed bottom-0 end-0 bg-primary text-white rounded" value="Help">
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</html>

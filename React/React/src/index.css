@@ -1,0 +1,7 @@
+/* .hey{
+    background: url({image.imageUrl} )center center/cover;
+} */
+.image{
+    height: 200px;
+    width: 200px;
+}
