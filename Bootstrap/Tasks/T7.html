@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <title>Document</title>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-black navbar-dark">
+        <div class="container-fluid">
+            <a href="" class="navbar-brand">
+             <img src="../images/logo.png" alt="" class="d-inline-block rounded-circle" width="20" height="20"> Sweet slice
+            </a>
+            <div class="collapse navbar-collapse">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a href="" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="" class="nav-link" data-bs-target="#login" data-bs-toggle="modal">Login</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <h1 class="mx-auto fw-bold text-center">Welcome to my website</h1>
+    <p class="text-center">Explore our website and login to continue</p>
+
+    <div class="modal fade" id="login">
+        <div class="modal-dialog modal-dialog-centered modal-xl">
+            <div class="modal-content">
+                <div class="modal-header bg-primary">
+                    <h2 class="text-light">User Login</h2>
+                    <button type="button" class="btn btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form action="" class="was-validated">
+                        <div class="form-floating">
+                            <input type="text" placeholder="Enter username" required class="form-control">
+                            <label for="" class="form-label">Username:</label>
+                            <div class="invalid-feedback">Please enter name</div>
+                        </div>
+                        <div class="form-floating">
+                            <input type="text" placeholder="Enter Password" required class="form-control">
+                            <label for="" class="form-label">Password:</label>
+                            <div class="invalid-feedback">Please enter Password</div>
+                        </div>
+                    </form>
+                    <div class="modal-footer">
+                        <button class="btn btn-success" data-bs-dismiss="modal">Save</button>
+                        <button class="btn btn-danger" data-bs-dismiss="modal">close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

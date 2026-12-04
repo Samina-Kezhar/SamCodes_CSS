@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <div class="mb-3">
+            <label for="" class="form-label">Email</label>
+            <input type="email" class="form-control" placeholder="XYZ">
+        </div>
+        <div class="form-floating">
+            <input type="email" class="form-control" placeholder="Email" disabled>
+            <label for="" class="fw-bold">Email Address</label>
+        </div>
+        <div>
+            <label for="" class="form-label fw-bold">User Id</label>
+            <input type="text" class="form-control-plaintext" value="IN-001" readonly>
+        </div>
+        <div class="form-floating">
+            <select name="" class="form-select" id="">
+                <option value="">Select Your City</option>
+                <option value=""> Rajkot</option>
+                <option value="">Ahmedabad</option>
+            </select>
+            <label for="">City</label>
+        </div>
+        <label for="" class="form-label">Gender</label>
+        <div class="form-check">
+            <input type="radio" class="form-check-input" name="Gender" value="Male">
+            <label for="" class="form-check-label">Male</label>
+        </div>
+         <div class="form-check">
+            <input type="radio" class="form-check-input" name="Gender" value="Female">
+            <label for="" class="form-check-label">Female</label>
+        </div>
+        <label for="" class="form-label">Hobbies</label>
+        <div class="form-check form-check-inline">
+            <input type="checkbox" class="form-check-input" value="V1">
+            <label for="" class="form-check-label">Reading</label>
+        </div>
+        <div class="form-check form-check-inline">
+            <input type="checkbox" class="form-check-input" value="V1">
+            <label for="" class="form-check-label">Reading</label>
+        </div>
+        <div class="form-check form-switch">
+            <input type="checkbox" class="form-check-input">
+            <label for="" class="form-check-label">subscribe</label>
+        </div>
+        <h5 class="mb-1">Satisfied level</h5>
+        <div class="d-flex justify-content-between mb-1">
+            <span>
+                very poor
+            </span>
+            <span>Poor</span>
+            <span>Average</span>
+            <span>Good</span>
+            <span>Excellent</span>
+        </div>
+        <input type="range" class="form-range" max="5" min="1" step="1">
+        <div class="input-group">
+            <span class="input-group-text">Rs</span>
+            <input type="text" class="form-control" placeholder="Amount">
+        </div>
+        <div class="input-group">
+            <input type="text" class="form-control" placeholder="user">
+            <span class="input-group-text">@</span>
+            <input type="text" class="form-control" placeholder="Domain">
+        </div>
+    </form>
+
+     <form action="" class="was-validated">
+            <div class="mb-3">
+                <label for="name" class="form-label">Name</label>
+                <input type="text" class="form-control" required>
+                <div class="valid-feedback">Name looks good</div>
+                <div class="invalid-feedback">please enter name</div>
+                <input type="submit" value="click">
+            </div>
+        </form>
+</body>
+</html>
